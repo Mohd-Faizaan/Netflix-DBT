@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt generated files
+target/
+logs/
+dbt_packages/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
