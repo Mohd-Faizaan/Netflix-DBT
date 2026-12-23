@@ -8,6 +8,8 @@ The project includes staging, dimension, fact, incremental, and snapshot models 
 
 ---
 
+![Selected dbt dependencies for rating history, release dates and movie tags](docs/case-netflix.png)
+
 ## Architecture
 
 ```
